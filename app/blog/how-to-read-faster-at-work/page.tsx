@@ -315,6 +315,12 @@ export default function HowToReadFasterAtWorkPage() {
           non-urgent channels. Use skim for ambient chatter and speed-read only
           for threads that produce decisions. Pin or bookmark the one message
           that matters so you are not re-scrolling the whole conversation later.
+          For a channel-by-channel playbook — email, Slack, and Teams —
+          see{" "}
+          <Link href="/blog/how-to-read-your-inbox-faster">
+            how to read your inbox faster
+          </Link>
+          .
         </p>
 
         <h2 id="rsvp-at-work">When RSVP helps at work</h2>

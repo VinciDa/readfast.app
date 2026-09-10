@@ -90,6 +90,36 @@ export function buildBreadcrumbJsonLd(post: BlogPost) {
   };
 }
 
+export function buildCategoryBreadcrumbJsonLd(
+  categoryLabel: string,
+  categoryHref: string,
+) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Home",
+        item: `${BASE_URL}/`,
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: "Blog",
+        item: `${BASE_URL}/blog/`,
+      },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: categoryLabel,
+        item: `${BASE_URL}${categoryHref}`,
+      },
+    ],
+  };
+}
+
 export function buildHowToJsonLd(
   name: string,
   description: string,

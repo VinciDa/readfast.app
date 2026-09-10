@@ -112,6 +112,15 @@ export default function DoesBionicReadingWorkPage() {
           </ArticleCta>
         }
       >
+        <aside className="blog-answer-capsule">
+          <p className="blog-answer-capsule-label">Direct answer</p>
+          <p>
+            Controlled tests find little or no speed or comprehension gain from
+            Bionic Reading. Prefer it as a comfort setting if you like how it
+            looks — not as a substitute for pacing, chunking, fewer regressions,
+            or RSVP training that actually change how your eyes move.
+          </p>
+        </aside>
         <p>
           In 2022, a screenshot went everywhere: ordinary prose with the{" "}
           <em>first half of each word bolded</em>. The pitch was simple and

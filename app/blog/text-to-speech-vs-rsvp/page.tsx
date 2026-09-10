@@ -151,7 +151,12 @@ export default function TextToSpeechVsRsvpPage() {
         <p>
           This guide draws a clean line between the modes, then gives a decision
           rule you can run in seconds — including when ADHD brains may benefit
-          from either, or both.
+          from either, or both. For a product-level head-to-head of a visual
+          RSVP app versus a TTS-first product, see{" "}
+          <Link href="/blog/readfast-vs-speechify">
+            ReadFast vs Speechify
+          </Link>
+          .
         </p>
 
         <h2 id="difference">TTS vs RSVP in plain terms</h2>

@@ -161,7 +161,12 @@ export default function HowToReadMoreBooksWithoutMoreTimePage() {
         <p>
           You do not need more time. You need a smaller habit, permission to
           quit, a saner TBR, and — quietly — a higher words-per-minute baseline
-          so the minutes you already have cover more ground.
+          so the minutes you already have cover more ground. Chasing a
+          Goodreads &ldquo;52 books&rdquo; badge? Run the math first in{" "}
+          <Link href="/blog/read-52-books-a-year-realistic">
+            is reading 52 books a year realistic
+          </Link>
+          .
         </p>
 
         <h2 id="time-myth">You don&apos;t need more hours</h2>

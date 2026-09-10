@@ -4,7 +4,43 @@ export type BlogCategory =
   | "data"
   | "audience"
   | "comparison"
-  | "habits";
+  | "habits"
+  | "trends";
+
+export const BLOG_CATEGORIES: BlogCategory[] = [
+  "technique",
+  "science",
+  "data",
+  "audience",
+  "comparison",
+  "habits",
+  "trends",
+];
+
+export const CATEGORY_LABELS: Record<BlogCategory, string> = {
+  technique: "Technique",
+  science: "Science",
+  data: "Data",
+  audience: "Audience",
+  comparison: "Comparison",
+  habits: "Habits",
+  trends: "Trends",
+};
+
+export const CATEGORY_DESCRIPTIONS: Record<BlogCategory, string> = {
+  technique:
+    "Practical speed-reading methods — chunking, RSVP, pacing, and drills you can train.",
+  science:
+    "What research actually shows about reading speed, attention, and comprehension.",
+  data: "Benchmarks, WPM charts, and how to interpret your reading speed test results.",
+  audience:
+    "Guides for students, professionals, ADHD readers, ESL learners, and exam-takers.",
+  comparison:
+    "Side-by-side looks at apps, formats, and methods so you can pick what fits.",
+  habits: "Systems for finishing more books, protecting focus, and building a reading practice.",
+  trends:
+    "Culture, AI, and attention shifts that are changing how — and why — we read.",
+};
 
 export type BlogPost = {
   slug: string;
@@ -21,6 +57,194 @@ export type BlogPost = {
 };
 
 export const posts: BlogPost[] = [
+  {
+    slug: "ai-summaries-vs-reading-comprehension",
+    href: "/blog/ai-summaries-vs-reading-comprehension",
+    title:
+      "AI Summaries Are Quietly Making You a Worse Reader — Here's the Research",
+    description:
+      "Relying on ChatGPT-style summaries can cut comprehension and persistence. Here's what recent studies show — and how paced, active reading protects the skill AI shortcuts skip.",
+    date: "2026-09-10",
+    readingMinutes: 8,
+    category: "trends",
+    tags: ["ai", "comprehension", "summaries", "deep-reading", "habits"],
+    keywords: [
+      "AI summaries vs reading",
+      "does ChatGPT hurt reading comprehension",
+      "AI summary reading skill",
+      "should I read or use AI summary",
+      "AI making you a worse reader",
+    ],
+  },
+  {
+    slug: "rsvp-reading-for-adhd",
+    href: "/blog/rsvp-reading-for-adhd",
+    title:
+      "RSVP Reading for ADHD: What the Research on Reading Without Eye Movements Shows",
+    description:
+      "ADHD readers often re-read the same line five times. RSVP removes eye-hunting logistics so attention stays on meaning — what the research suggests, where it helps, and how to try it.",
+    date: "2026-09-10",
+    readingMinutes: 8,
+    category: "audience",
+    tags: ["adhd", "rsvp", "focus", "research", "speed-reading"],
+    keywords: [
+      "RSVP reading for ADHD",
+      "ADHD RSVP",
+      "reading without eye movements ADHD",
+      "ADHD focus reading app",
+      "paced reading ADHD",
+    ],
+  },
+  {
+    slug: "speed-reading-for-lawyers",
+    href: "/blog/speed-reading-for-lawyers",
+    title: "Speed Reading for Lawyers: Getting Through Briefs and Contracts Faster",
+    description:
+      "Legal reading is high-stakes volume work. Learn triage for briefs and contracts, when paced reading helps, and how to protect accuracy while reclaiming billable hours from document stacks.",
+    date: "2026-09-10",
+    readingMinutes: 8,
+    category: "audience",
+    tags: ["lawyers", "professionals", "contracts", "pdf", "productivity"],
+    keywords: [
+      "speed reading for lawyers",
+      "how to read contracts faster",
+      "legal brief reading tips",
+      "read case law faster",
+      "lawyer reading speed",
+    ],
+  },
+  {
+    slug: "how-to-read-your-inbox-faster",
+    href: "/blog/how-to-read-your-inbox-faster",
+    title:
+      "How to Read Your Inbox Faster: Fixing Email and Slack/Teams Overload",
+    description:
+      "Knowledge workers face 100+ emails and 150+ chat messages a day. Here's a channel-specific triage system for email, Slack, and Teams — plus when paced reading belongs in the mix.",
+    date: "2026-09-10",
+    readingMinutes: 8,
+    category: "audience",
+    tags: ["email", "slack", "teams", "productivity", "professionals"],
+    keywords: [
+      "how to read emails faster",
+      "inbox overload",
+      "read Slack faster",
+      "Microsoft Teams message overload",
+      "process inbox faster",
+    ],
+  },
+  {
+    slug: "best-read-it-later-apps-pocket-alternatives",
+    href: "/blog/best-read-it-later-apps-pocket-alternatives",
+    title:
+      "Pocket Shut Down: The Best Read-It-Later Apps for Speed Readers in 2026",
+    description:
+      "Mozilla Pocket is gone. Compare the best Pocket alternatives for speed readers — and how to stop hoarding articles and actually finish what you save.",
+    date: "2026-09-10",
+    readingMinutes: 9,
+    category: "comparison",
+    tags: ["pocket", "read-it-later", "apps", "comparison", "habits"],
+    keywords: [
+      "Pocket alternatives 2026",
+      "best read it later apps",
+      "Pocket shut down alternatives",
+      "Instapaper vs Readwise",
+      "read later apps for speed readers",
+    ],
+  },
+  {
+    slug: "read-52-books-a-year-realistic",
+    href: "/blog/read-52-books-a-year-realistic",
+    title:
+      "Is Reading 52 Books a Year Realistic? The Math (and a Plan) That Actually Works",
+    description:
+      "One book a week sounds heroic until you do the pages-per-day math. Here's what 52 books/year really requires at your WPM — and a sustainable plan that avoids reading-challenge burnout.",
+    date: "2026-09-10",
+    readingMinutes: 8,
+    category: "habits",
+    tags: ["reading-challenge", "habits", "tbr", "wpm", "books"],
+    keywords: [
+      "is reading 52 books a year realistic",
+      "how to read 52 books a year",
+      "1 book a week",
+      "Goodreads reading challenge",
+      "how many books a year is realistic",
+    ],
+  },
+  {
+    slug: "how-to-read-faster-in-a-second-language",
+    href: "/blog/how-to-read-faster-in-a-second-language",
+    title:
+      "How to Read Faster in a Second Language: ESL Reading Speed Strategies",
+    description:
+      "Second-language reading often sits at 100–200 WPM — and that is normal. Learn research-backed ways to raise ESL reading speed without sacrificing comprehension.",
+    date: "2026-09-10",
+    readingMinutes: 8,
+    category: "audience",
+    tags: ["esl", "second-language", "bilingual", "reading-speed", "students"],
+    keywords: [
+      "how to read faster in a second language",
+      "ESL reading speed",
+      "increase reading speed English second language",
+      "normal reading speed second language",
+      "bilingual reading strategies",
+    ],
+  },
+  {
+    slug: "speed-reading-for-exams-uk-australia-canada",
+    href: "/blog/speed-reading-for-exams-uk-australia-canada",
+    title:
+      "Timed Reading Exams in the UK, Australia, and Canada: GCSE, A-Level, HSC, and OSSLT Strategies",
+    description:
+      "Timed comprehension papers reward structure mapping more than raw WPM. Practical strategies for GCSE, A-Level, HSC/VCE, and Canada's OSSLT — plus when paced practice helps.",
+    date: "2026-09-10",
+    readingMinutes: 9,
+    category: "audience",
+    tags: ["exams", "uk", "australia", "canada", "students", "comprehension"],
+    keywords: [
+      "GCSE reading comprehension tips",
+      "A-Level timed reading strategy",
+      "HSC reading comprehension",
+      "OSSLT reading tips",
+      "speed reading for UK exams",
+    ],
+  },
+  {
+    slug: "readfast-vs-spreeder",
+    href: "/blog/readfast-vs-spreeder",
+    title: "ReadFast vs Spreeder: Which RSVP Reading App Is Better in 2026?",
+    description:
+      "An honest head-to-head of ReadFast and Spreeder — RSVP features, platforms, training style, pricing fit, and who each app serves best.",
+    date: "2026-09-10",
+    readingMinutes: 8,
+    category: "comparison",
+    tags: ["apps", "comparison", "rsvp", "spreeder", "readfast"],
+    keywords: [
+      "ReadFast vs Spreeder",
+      "Spreeder alternative",
+      "best RSVP app 2026",
+      "Spreeder vs ReadFast",
+      "RSVP reading app comparison",
+    ],
+  },
+  {
+    slug: "readfast-vs-speechify",
+    href: "/blog/readfast-vs-speechify",
+    title:
+      "ReadFast vs Speechify: RSVP Speed Reading vs Text-to-Speech, Compared",
+    description:
+      "Speechify is audio-first TTS; ReadFast is visual RSVP training. Compare methods, use cases, pricing fit, and when you might want both.",
+    date: "2026-09-10",
+    readingMinutes: 8,
+    category: "comparison",
+    tags: ["apps", "comparison", "speechify", "tts", "rsvp", "readfast"],
+    keywords: [
+      "ReadFast vs Speechify",
+      "Speechify vs RSVP",
+      "Speechify alternative for speed reading",
+      "TTS vs speed reading app",
+      "Speechify vs ReadFast",
+    ],
+  },
   {
     slug: "why-reading-feels-difficult-now",
     href: "/blog/why-reading-feels-difficult-now",
@@ -715,6 +939,16 @@ export function getPost(slug: string): BlogPost {
     throw new Error(`Unknown blog post: ${slug}`);
   }
   return post;
+}
+
+export function getPostsByCategory(category: BlogCategory): BlogPost[] {
+  return posts
+    .filter((entry) => entry.category === category)
+    .sort((a, b) => b.date.localeCompare(a.date));
+}
+
+export function isBlogCategory(value: string): value is BlogCategory {
+  return (BLOG_CATEGORIES as string[]).includes(value);
 }
 
 export function getRelatedPosts(slug: string, limit = 3): BlogPost[] {

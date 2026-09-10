@@ -114,6 +114,16 @@ export default function DoesSpeedReadingActuallyWorkPage() {
           </ArticleCta>
         }
       >
+        <aside className="blog-answer-capsule">
+          <p className="blog-answer-capsule-label">Direct answer</p>
+          <p>
+            Yes for realistic gains: many adults can train toward roughly
+            400–600 WPM on suitable non-fiction with solid comprehension. No for
+            miracle claims — 1,000+ WPM with full detail retention is usually
+            skimming rebranded. Train pacing and eye-movement habits; measure
+            comprehension, not vanity speed.
+          </p>
+        </aside>
         <h2 id="verdict">The honest verdict</h2>
         <p>
           Yes — <em>if</em> you mean becoming a more efficient reader who can

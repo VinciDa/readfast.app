@@ -1,5 +1,9 @@
 import { MetadataRoute } from "next";
-import { getPostLastModified, posts } from "@/lib/blog-posts";
+import {
+  BLOG_CATEGORIES,
+  getPostLastModified,
+  posts,
+} from "@/lib/blog-posts";
 
 export const dynamic = "force-static";
 
@@ -47,6 +51,23 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
+  const categoryRoutes: MetadataRoute.Sitemap = BLOG_CATEGORIES.map(
+    (category) => ({
+      url: `${BASE_URL}/blog/category/${category}/`,
+      lastModified: new Date(
+        posts.reduce(
+          (latest, post) =>
+            getPostLastModified(post) > latest
+              ? getPostLastModified(post)
+              : latest,
+          posts[0]?.date ?? "2026-09-10",
+        ),
+      ),
+      changeFrequency: "weekly" as const,
+      priority: 0.7,
+    }),
+  );
+
   const blogRoutes: MetadataRoute.Sitemap = posts.map((post) => ({
     url: `${BASE_URL}${post.href}/`,
     lastModified: new Date(getPostLastModified(post)),
@@ -54,5 +75,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  return [...staticRoutes, ...blogRoutes];
+  return [...staticRoutes, ...categoryRoutes, ...blogRoutes];
 }

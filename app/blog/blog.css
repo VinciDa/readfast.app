@@ -60,7 +60,113 @@
   line-height: 1.18;
   letter-spacing: -0.02em;
   text-wrap: balance;
-  margin-bottom: 2.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.blog-category-intro {
+  margin: 0 0 1.75rem;
+  max-width: 40rem;
+  color: #d5dbe8;
+  line-height: 1.65;
+}
+
+.blog-category-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin: 0 0 2.25rem;
+  font-family: var(--font-instrument-sans), system-ui, sans-serif;
+}
+
+.blog-category-chip {
+  display: inline-flex;
+  align-items: center;
+  height: 2rem;
+  padding: 0 0.85rem;
+  border-radius: 999px;
+  border: 1px solid var(--color-border);
+  background: transparent;
+  color: #c5cddc;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.blog-category-chip:hover {
+  border-color: color-mix(in srgb, var(--color-accent) 45%, var(--color-border));
+  color: var(--color-foreground);
+}
+
+.blog-category-chip.is-active {
+  border-color: var(--color-accent);
+  background: color-mix(in srgb, var(--color-accent) 16%, transparent);
+  color: var(--color-accent);
+}
+
+.blog-category-badge {
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 0.55rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  border: 1px solid var(--color-border);
+  font-family: var(--font-instrument-sans), system-ui, sans-serif;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--color-muted);
+}
+
+.blog-category-badge:hover {
+  color: var(--color-accent);
+  border-color: color-mix(in srgb, var(--color-accent) 40%, var(--color-border));
+}
+
+.blog-category-empty {
+  color: #d5dbe8;
+  line-height: 1.65;
+}
+
+.blog-text-button {
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--color-accent);
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.blog-answer-capsule {
+  margin: 0 0 1.75em;
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+  background: color-mix(in srgb, var(--color-surface) 90%, transparent);
+}
+
+.blog-answer-capsule-label {
+  margin: 0 0 0.4rem;
+  font-family: var(--font-instrument-sans), system-ui, sans-serif;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.blog-answer-capsule p {
+  margin: 0;
+  color: #e6eaf2;
+  line-height: 1.65;
 }
 
 .blog-meta {

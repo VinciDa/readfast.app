@@ -114,6 +114,16 @@ export default function BestReadingAppsForAdhdPage() {
           </ArticleCta>
         }
       >
+        <aside className="blog-answer-capsule">
+          <p className="blog-answer-capsule-label">Direct answer</p>
+          <p>
+            The best ADHD reading apps give attention an external rail — RSVP
+            pacing, guided highlight, focus modes, or text-to-speech — so you
+            finish instead of re-reading the same sentence. Pick by method fit,
+            not hype; many readers combine a visual pacer for focus blocks with
+            TTS for commuting.
+          </p>
+        </aside>
         <p>
           If you have ADHD (or ADHD-like attention), reading often dies the
           same way: you open the PDF, make it three sentences in, notice you
@@ -167,7 +177,9 @@ export default function BestReadingAppsForAdhdPage() {
         <p>
           Best when silent reading matters, wording must stay precise, and you
           tend to abandon pages because your eyes drift rather than because
-          decoding is exhausting.
+          decoding is exhausting. For the research-backed mechanism behind that
+          metronome effect, see{" "}
+          <Link href="/blog/rsvp-reading-for-adhd">RSVP reading for ADHD</Link>.
         </p>
 
         <h3>2. Guided highlight / focus-line tools</h3>

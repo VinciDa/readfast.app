@@ -319,6 +319,8 @@ export default function HowToFocusWhileReadingAdhdPage() {
           <Link href="/blog/best-reading-apps-for-adhd">
             best reading apps for ADHD
           </Link>
+          . For why paced RSVP specifically helps ADHD attention, see{" "}
+          <Link href="/blog/rsvp-reading-for-adhd">RSVP reading for ADHD</Link>
           . This article stays on techniques you can use with almost any format.
         </p>
 

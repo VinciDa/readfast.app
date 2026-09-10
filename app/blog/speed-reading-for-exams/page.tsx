@@ -157,7 +157,12 @@ export default function SpeedReadingForExamsPage() {
             reading faster without losing comprehension
           </Link>{" "}
           — but exam reading is a different sport from pleasure reading or
-          textbook study. Treat it like one.
+          textbook study. Treat it like one. Taking GCSE, A-Level, HSC/VCE, or
+          Canada&apos;s OSSLT instead? See our{" "}
+          <Link href="/blog/speed-reading-for-exams-uk-australia-canada">
+            UK, Australia, and Canada timed reading guide
+          </Link>
+          .
         </p>
 
         <aside className="blog-callout">

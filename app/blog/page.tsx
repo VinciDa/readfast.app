@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import { formatPostDate, posts } from "@/lib/blog-posts";
-import TrackedNavLink from "@/components/TrackedNavLink";
+import BlogIndexClient from "@/components/blog/BlogIndexClient";
+import { posts } from "@/lib/blog-posts";
 
 export const metadata: Metadata = {
   title: "ReadFast Blog | Speed Reading, Focus, and Comprehension",
@@ -47,26 +47,7 @@ export default function BlogIndexPage() {
       <section className="blog-index mx-auto px-5">
         <p className="blog-kicker">ReadFast Blog</p>
         <h1 className="blog-index-title">Reading Insights</h1>
-
-        <ul className="blog-post-list">
-          {sorted.map((post) => (
-            <li key={post.href}>
-              <TrackedNavLink
-                href={post.href}
-                target={post.slug}
-                source="blog_index"
-              >
-                <h2>{post.title}</h2>
-                <p>{post.description}</p>
-                <p className="blog-meta">
-                  <time dateTime={post.date}>{formatPostDate(post.date)}</time>
-                  <span aria-hidden="true"> · </span>
-                  <span>{post.readingMinutes} min read</span>
-                </p>
-              </TrackedNavLink>
-            </li>
-          ))}
-        </ul>
+        <BlogIndexClient posts={sorted} />
       </section>
     </main>
   );

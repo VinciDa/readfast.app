@@ -113,6 +113,16 @@ export default function AverageReadingSpeedByAgePage() {
           </ArticleCta>
         }
       >
+        <aside className="blog-answer-capsule">
+          <p className="blog-answer-capsule-label">Direct answer</p>
+          <p>
+            Silent adult reading of English non-fiction averages about 238 WPM
+            (Brysbaert meta-analysis) — not the vague &ldquo;300 WPM&rdquo; still
+            cited online. Children&apos;s oral rates rise with grade level; adult
+            silent rates vary by text difficulty and comprehension demand. Use
+            charts as context, then test yourself on real material.
+          </p>
+        </aside>
         <p>
           If you only remember one number from this page, make it this: for
           typical silent reading of English non-fiction, adults average about{" "}
