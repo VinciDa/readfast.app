@@ -136,33 +136,19 @@ export function track(event: AuditEvent, properties: AnalyticsProps = {}): void 
   };
 
   const body = JSON.stringify(payload);
-  const local = isLocalHost();
-
-  // Cross-origin JSON + custom header is blocked today: OPTIONS returns 401
-  // and the API sends no Access-Control-Allow-* headers. A "simple" POST
-  // (text/plain, no custom headers) is actually delivered by the browser.
-  // Pass the key as write_key so the API can authenticate without a header.
-  const url = local
-    ? LOCAL_ENDPOINT
-    : `${REMOTE_ENDPOINT}?write_key=${encodeURIComponent(WRITE_KEY)}`;
-
-  const headers: Record<string, string> = local
-    ? {
-        accept: "application/json",
-        "Content-Type": "application/json",
-        "X-Audit-Write-Key": WRITE_KEY,
-        "X-Audit-Api-Key": WRITE_KEY,
-      }
-    : {
-        "Content-Type": "text/plain;charset=UTF-8",
-      };
+  // Same-origin rewrite in `next dev`; production posts cross-origin JSON + write key.
+  const url = isLocalHost() ? LOCAL_ENDPOINT : REMOTE_ENDPOINT;
 
   void fetch(url, {
     method: "POST",
-    headers,
+    headers: {
+      accept: "application/json",
+      "Content-Type": "application/json",
+      "X-Audit-Write-Key": WRITE_KEY,
+    },
     body,
     keepalive: true,
-    mode: local ? "cors" : "no-cors",
+    mode: "cors",
   }).catch((error) => {
     console.warn("[analytics] failed to send", event, error);
   });
