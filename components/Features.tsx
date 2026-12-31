@@ -1,7 +1,3 @@
-"use client";
-
-import { motion } from "framer-motion";
-
 const features = [
   {
     tag: "RSVP Speed Reading",
@@ -227,13 +223,7 @@ export default function Features() {
   return (
     <section id="features" className="py-24 lg:py-32">
       <div className="max-w-7xl mx-auto px-5 lg:px-8">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-100px" }}
-          transition={{ duration: 0.5 }}
-          className="text-center mb-16 lg:mb-20"
-        >
+        <div className="text-center mb-16 lg:mb-20">
           <p className="text-xs tracking-[0.25em] uppercase text-accent font-mono mb-4">
             Features
           </p>
@@ -242,16 +232,12 @@ export default function Features() {
             <br />
             <span className="text-accent">read without limits</span>
           </h2>
-        </motion.div>
+        </div>
 
         <div className="space-y-20 lg:space-y-32">
           {features.map((feature, i) => (
-            <motion.div
+            <div
               key={feature.tag}
-              initial={{ opacity: 0, y: 40 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-80px" }}
-              transition={{ duration: 0.6 }}
               className={`grid lg:grid-cols-2 gap-10 lg:gap-16 items-center ${i % 2 === 1 ? "lg:direction-rtl" : ""}`}
               style={i % 2 === 1 ? { direction: "rtl" } : undefined}
             >
@@ -298,7 +284,7 @@ export default function Features() {
                   ))}
                 </ul>
               </div>
-            </motion.div>
+            </div>
           ))}
         </div>
       </div>

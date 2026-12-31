@@ -9,7 +9,7 @@ import {
   buildBreadcrumbJsonLd,
   buildFaqPageJsonLd,
 } from "@/lib/blog-jsonld";
-import digitalPacerDemo from "@/res/4.jpg";
+import digitalPacerDemo from "@/res/visual-pacer-demo.webp";
 
 const post = getPost("visual-pacer-reading-speed");
 

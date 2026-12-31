@@ -1,11 +1,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { motion } from "framer-motion";
 import BrandLogo from "@/components/BrandLogo";
 import TrackedNavLink from "@/components/TrackedNavLink";
-import { getStoreUrl } from "@/lib/platform";
-import { trackStoreClick } from "@/lib/analytics";
+import StoreTextLink from "@/components/StoreTextLink";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -17,10 +15,7 @@ export default function Navbar() {
   }, []);
 
   return (
-    <motion.nav
-      initial={{ opacity: 0, y: -10 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.4 }}
+    <nav
       className={`fixed top-0 left-0 right-0 z-50 pt-[max(1rem,env(safe-area-inset-top))] transition-all duration-300 ${
         scrolled
           ? "bg-bg/80 backdrop-blur-xl border-b border-border/60"
@@ -29,7 +24,11 @@ export default function Navbar() {
     >
       <div className="max-w-7xl mx-auto flex h-16 items-center justify-between px-5 lg:px-8">
         <TrackedNavLink href="/" target="home" source="nav" className="group">
-          <BrandLogo size="sm" wordmarkClassName="text-lg sm:text-xl" />
+          <BrandLogo
+            size="sm"
+            wordmarkClassName="text-lg sm:text-xl"
+            priority
+          />
         </TrackedNavLink>
 
         <div className="flex items-center gap-4">
@@ -57,17 +56,15 @@ export default function Navbar() {
           >
             Blogs
           </TrackedNavLink>
-          <a
-            href={getStoreUrl("ios", "nav_cta")}
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={() => trackStoreClick("nav_cta", "ios")}
-            className="hidden sm:inline-flex items-center gap-2 h-10 px-5 rounded-lg bg-accent text-bg text-sm font-semibold transition-all duration-200 hover:scale-[1.03] hover:brightness-110"
+          <StoreTextLink
+            store="ios"
+            placement="nav_cta"
+            className="hidden sm:inline-flex items-center gap-2 h-10 px-5 rounded-lg bg-accent text-bg text-sm font-semibold transition-all duration-200 hover:brightness-110"
           >
             Download Free
-          </a>
+          </StoreTextLink>
         </div>
       </div>
-    </motion.nav>
+    </nav>
   );
 }

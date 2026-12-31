@@ -1,9 +1,6 @@
-"use client";
-
 import BrandLogo from "@/components/BrandLogo";
 import TrackedNavLink from "@/components/TrackedNavLink";
-import { getStoreUrl } from "@/lib/platform";
-import { trackStoreClick } from "@/lib/analytics";
+import StoreTextLink from "@/components/StoreTextLink";
 
 export default function Footer() {
   return (
@@ -37,24 +34,20 @@ export default function Footer() {
             <a href="#" className="hover:text-foreground transition-colors">
               Privacy Policy
             </a>
-            <a
-              href={getStoreUrl("ios", "footer_link")}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => trackStoreClick("footer_link", "ios")}
+            <StoreTextLink
+              store="ios"
+              placement="footer_link"
               className="hover:text-foreground transition-colors"
             >
               App Store
-            </a>
-            <a
-              href={getStoreUrl("android", "footer_link")}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => trackStoreClick("footer_link", "android")}
+            </StoreTextLink>
+            <StoreTextLink
+              store="android"
+              placement="footer_link"
               className="hover:text-foreground transition-colors"
             >
               Google Play
-            </a>
+            </StoreTextLink>
           </div>
         </div>
       </div>

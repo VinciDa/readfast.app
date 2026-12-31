@@ -1,20 +1,8 @@
 import type { Metadata } from "next";
-import { Instrument_Sans, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { withBasePath } from "@/lib/base-path";
+import { jetbrainsMono } from "@/lib/fonts";
 import PageViewTracker from "@/components/PageViewTracker";
-
-const instrumentSans = Instrument_Sans({
-  variable: "--font-instrument-sans",
-  subsets: ["latin"],
-  display: "swap",
-});
-
-const jetbrainsMono = JetBrains_Mono({
-  variable: "--font-jetbrains",
-  subsets: ["latin"],
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   title: "ReadFast — Speed Reading App | Improve Reading Speed & Comprehension",
@@ -25,7 +13,7 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   icons: {
-    icon: withBasePath("/readfast-logo.jpg"),
+    icon: withBasePath("/favicon-32.png"),
     apple: withBasePath("/readfast-logo.jpg"),
   },
   keywords: [
@@ -148,7 +136,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${instrumentSans.variable} ${jetbrainsMono.variable} antialiased`}
+      className={`${jetbrainsMono.variable} antialiased`}
     >
       <head>
         <script

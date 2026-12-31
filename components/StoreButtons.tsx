@@ -53,8 +53,8 @@ export default function StoreButtons({
       target="_blank"
       rel="noopener noreferrer"
       onClick={() => trackStoreClick(utmContent, "ios")}
-      className={`inline-flex items-center justify-center rounded-xl font-medium transition-all duration-200 hover:scale-[1.03] ${sizeClasses} ${
-        (iosFirst ? true : false)
+      className={`inline-flex items-center justify-center rounded-xl font-medium transition-colors duration-200 ${sizeClasses} ${
+        iosFirst
           ? "bg-accent text-bg hover:brightness-110"
           : "border border-border bg-surface-alt text-foreground hover:border-accent/40"
       }`}
@@ -68,8 +68,8 @@ export default function StoreButtons({
       target="_blank"
       rel="noopener noreferrer"
       onClick={() => trackStoreClick(utmContent, "android")}
-      className={`inline-flex items-center justify-center rounded-xl font-medium transition-all duration-200 hover:scale-[1.03] ${sizeClasses} ${
-        (!iosFirst ? true : false)
+      className={`inline-flex items-center justify-center rounded-xl font-medium transition-colors duration-200 ${sizeClasses} ${
+        !iosFirst
           ? "bg-accent text-bg hover:brightness-110"
           : "border border-border bg-surface-alt text-foreground hover:border-accent/40"
       }`}

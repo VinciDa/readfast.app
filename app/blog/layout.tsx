@@ -1,13 +1,7 @@
-import { Literata } from "next/font/google";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import { instrumentSans, literata } from "@/lib/fonts";
 import "./blog.css";
-
-const literata = Literata({
-  variable: "--font-literata",
-  subsets: ["latin"],
-  display: "swap",
-});
 
 export default function BlogLayout({
   children,
@@ -15,7 +9,9 @@ export default function BlogLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <div className={`${literata.variable} blog-shell`}>
+    <div
+      className={`${literata.variable} ${instrumentSans.variable} blog-shell`}
+    >
       <Navbar />
       {children}
       <Footer />

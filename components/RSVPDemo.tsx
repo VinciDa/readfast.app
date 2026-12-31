@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import { motion } from "framer-motion";
 import StoreButtons from "./StoreButtons";
 import RsvpWord from "@/components/rsvp/RsvpWord";
 import { useRsvpPlayer } from "@/components/rsvp/useRsvpPlayer";
@@ -30,13 +29,7 @@ export default function RSVPDemo() {
   return (
     <section id="demo" className="py-24 lg:py-32">
       <div className="max-w-4xl mx-auto px-5 lg:px-8">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-100px" }}
-          transition={{ duration: 0.5 }}
-          className="text-center mb-12"
-        >
+        <div className="text-center mb-12">
           <p className="text-xs tracking-[0.25em] uppercase text-accent font-mono mb-4">
             15-second RSVP demo
           </p>
@@ -47,15 +40,9 @@ export default function RSVPDemo() {
             One word at a time, locked on the mint letter. This is a taste —
             the app is where you read PDFs, books, and your whole list.
           </p>
-        </motion.div>
+        </div>
 
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
-          className="rounded-2xl bg-surface border border-border overflow-hidden"
-        >
+        <div className="rounded-2xl bg-surface border border-border overflow-hidden">
           <div className="relative bg-bg min-h-[220px] flex items-center justify-center p-8 border-b border-border">
             {!player.started && !player.finished && (
               <p className="text-muted text-sm">Press play to start the demo</p>
@@ -189,7 +176,7 @@ export default function RSVPDemo() {
               .
             </p>
           </div>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

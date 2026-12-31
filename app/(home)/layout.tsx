@@ -1,10 +1,4 @@
-import { Literata } from "next/font/google";
-
-const literata = Literata({
-  variable: "--font-literata",
-  subsets: ["latin"],
-  display: "swap",
-});
+import { literata } from "@/lib/fonts";
 
 export default function HomeLayout({
   children,

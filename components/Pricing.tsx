@@ -1,6 +1,3 @@
-"use client";
-
-import { motion } from "framer-motion";
 import StoreButtons from "./StoreButtons";
 
 const plans = [
@@ -43,13 +40,7 @@ export default function Pricing() {
   return (
     <section id="pricing" className="py-24 lg:py-32 bg-surface">
       <div className="max-w-5xl mx-auto px-5 lg:px-8">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-100px" }}
-          transition={{ duration: 0.5 }}
-          className="text-center mb-14"
-        >
+        <div className="text-center mb-14">
           <p className="text-xs tracking-[0.25em] uppercase text-accent font-mono mb-4">
             Pricing
           </p>
@@ -60,16 +51,12 @@ export default function Pricing() {
             No paywall to start reading faster. Premium unlocks the full
             experience.
           </p>
-        </motion.div>
+        </div>
 
         <div className="grid md:grid-cols-2 gap-6 max-w-3xl mx-auto mb-10">
-          {plans.map((plan, i) => (
-            <motion.div
+          {plans.map((plan) => (
+            <div
               key={plan.name}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: i * 0.12, duration: 0.5 }}
               className={`relative rounded-2xl p-7 lg:p-8 border transition-all duration-300 ${
                 plan.highlighted
                   ? "bg-accent/5 border-accent/30 shadow-lg shadow-accent/5"
@@ -122,17 +109,11 @@ export default function Pricing() {
                   </li>
                 ))}
               </ul>
-            </motion.div>
+            </div>
           ))}
         </div>
 
-        <motion.div
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.5 }}
-          className="text-center"
-        >
+        <div className="text-center">
           <div className="flex flex-wrap justify-center gap-4 mb-8 text-sm text-muted">
             <span>Also available:</span>
             {otherPricing.map((p) => (
@@ -147,7 +128,7 @@ export default function Pricing() {
             utmContent="pricing_cta"
             className="justify-center"
           />
-        </motion.div>
+        </div>
       </div>
     </section>
   );

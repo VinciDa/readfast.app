@@ -1,6 +1,3 @@
-"use client";
-
-import { motion } from "framer-motion";
 import BrandLogo from "@/components/BrandLogo";
 import StoreButtons from "./StoreButtons";
 
@@ -11,12 +8,7 @@ export default function FinalCTA() {
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-accent/5 rounded-full blur-3xl pointer-events-none" />
 
       <div className="relative max-w-4xl mx-auto px-5 lg:px-8 text-center">
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "-80px" }}
-          transition={{ duration: 0.6 }}
-        >
+        <div>
           <div className="flex justify-center mb-8">
             <BrandLogo size="lg" showWordmark={false} />
           </div>
@@ -44,7 +36,7 @@ export default function FinalCTA() {
             <span className="text-border">·</span>
             <span>iOS & Android</span>
           </div>
-        </motion.div>
+        </div>
       </div>
     </section>
   );
